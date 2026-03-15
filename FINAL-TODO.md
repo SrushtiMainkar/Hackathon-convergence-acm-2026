@@ -1,0 +1,1 @@
+# FINAL TODO: Polish Heatmap/Orderbook/Radar\n1. [ ] Expand heatmap to 20 dynamic/stock-linked signals\n2. [ ] Pre-populate orderbook with 10 bids/asks per side\n3. [ ] Add radar legend UI (values, labels)\n4. [ ] CSS additions\n5. [ ] Complete\n\nStatus: Ready for hackathon submission!
